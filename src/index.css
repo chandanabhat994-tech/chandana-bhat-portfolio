@@ -1,12 +1,31 @@
 @import "tailwindcss";
 
-html {
-  scroll-behavior: smooth;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #efe3da;
+    color: #2e1418;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
 }
 
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: #0f0f1a;
-  color: white;
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-signature {
+  font-family: "Great Vibes", cursive;
+}
+
+.burgundy-texture {
+  background-color: #2b1115;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(110, 42, 52, 0.35) 0%, transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(88, 30, 39, 0.3) 0%, transparent 50%);
 }
