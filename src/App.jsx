@@ -4,7 +4,6 @@ import {
   FaGithub,
   FaLinkedin,
   FaEnvelope,
-  FaPhone,
   FaFileLines,
   FaLocationDot,
   FaArrowUpRightFromSquare,
@@ -522,21 +521,17 @@ function App() {
     },
   ];
 
-  const milestones = [
+  const workExperience = [
     {
-      title: "ARCHELOS INTELSENSE TECHNOLOGIES",
-      detail:
-        "ML & AI Cybersecurity Intern — Worked on data preprocessing, model development, performance evaluation, and AI security prototypes (Jan – Apr 2025).",
-    },
-    {
-      title: "ARGONYX HACKATHON (24 HRS)",
-      detail:
-        "Built HazardLens — Real-time PPE compliance (96.42% precision) and polygon zone-intrusion monitoring platform (Sept 2026).",
-    },
-    {
-      title: "LIVE AI & ML DEPLOYMENTS",
-      detail:
-        "Shipped production web apps including NIDS (NSL-KDD classifier on Render) and CodeXplain Hub (GenAI code workspace on Streamlit).",
+      company: "Archelos Intelsense Technologies Pvt Ltd",
+      role: "Generative AI & ML Intern",
+      period: "Jan 2025 – Apr 2025 · 3 Months",
+      highlights: [
+        "Contributed to ML and AI-driven cybersecurity projects, spanning end-to-end data preprocessing, feature engineering, model development, and performance evaluation.",
+        "Built and prototyped AI-driven applications, applying machine learning techniques to real-world threat detection and security use cases.",
+        "Collaborated on iterative model tuning and validation workflows to improve reliability on security datasets.",
+      ],
+      tags: ["Python", "Machine Learning", "Cybersecurity", "Data Preprocessing", "Model Evaluation"],
     },
   ];
 
@@ -728,8 +723,11 @@ function App() {
             transition={{ duration: 0.75, delay: 0.1 }}
             className="md:col-span-6 relative z-10 pt-2 md:pt-4"
           >
-            <p className="text-xs md:text-sm tracking-[0.26em] uppercase text-[#3D1D22] font-semibold">
+            <p className="text-sm md:text-base tracking-[0.24em] uppercase text-[#140507] font-bold">
               AI &amp; Full Stack Developer
+            </p>
+            <p className="mt-2 text-xs md:text-sm tracking-[0.22em] uppercase text-[#140507] font-semibold">
+              Bengaluru, India
             </p>
 
             {/* Ornamental Rule */}
@@ -744,10 +742,6 @@ function App() {
               design, thoughtful interaction, and meaningful technical work. I
               enjoy combining web development with AI/ML to build projects that
               are visually appealing and practically useful.
-            </p>
-
-            <p className="mt-5 text-[11px] tracking-[0.24em] uppercase text-[#3D1D22] font-medium">
-              Bengaluru, India
             </p>
 
             {/* Editorial Action Links + Quick Social Icons */}
@@ -937,17 +931,17 @@ function App() {
         </div>
       </section>
 
-      {/* Capabilities & Milestones Split (Cream Section) */}
+      {/* Interests & Work Experience Split (Cream Section) */}
       <section id="about" className="max-w-6xl mx-auto px-6 md:px-12 py-16 md:py-24">
-        <div className="grid md:grid-cols-11 gap-10 md:gap-6 items-start">
-          {/* Left Column: What I Do */}
+        <div className="grid md:grid-cols-11 gap-10 md:gap-6 items-stretch">
+          {/* Left Column: Interests */}
           <Motion.div
             variants={fadeUp}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6 }}
-            className="md:col-span-5"
+            className="md:col-span-5 flex flex-col"
           >
             <div className="flex items-center gap-3 mb-8">
               <div className="h-px flex-1 bg-[#D8C1B8]" />
@@ -957,10 +951,10 @@ function App() {
               <div className="h-px flex-1 bg-[#D8C1B8]" />
             </div>
 
-            <div className="space-y-7">
+            <div className="flex-1 border border-[#D8C1B8] bg-[#FBF7F4] p-6 md:p-7 flex flex-col justify-between space-y-6">
               {capabilities.map((item) => (
                 <div key={item.title} className="flex items-start gap-4">
-                  <div className="w-11 h-11 rounded-full border border-[#C48F84] bg-[#FBF7F4] flex items-center justify-center text-[#7A3E44] shrink-0 shadow-[0_0_0_3px_#EFE3DA,0_0_0_4px_rgba(196,143,132,0.35)]">
+                  <div className="w-11 h-11 rounded-full border border-[#C48F84] bg-[#EFE3DA] flex items-center justify-center text-[#7A3E44] shrink-0">
                     {item.icon}
                   </div>
                   <div>
@@ -983,36 +977,61 @@ function App() {
             <div className="w-px flex-1 bg-[#D8C1B8]" />
           </div>
 
-          {/* Right Column: Milestones & Experience */}
+          {/* Right Column: Work Experience */}
           <Motion.div
             variants={fadeUp}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="md:col-span-5"
+            className="md:col-span-5 flex flex-col"
           >
             <div className="flex items-center gap-3 mb-8">
               <div className="h-px flex-1 bg-[#D8C1B8]" />
               <h2 className="font-editorial font-bold text-xl md:text-2xl tracking-[0.2em] uppercase text-[#140507] [-webkit-text-stroke:0.45px_currentColor]">
-                Milestones
+                Work Experience
               </h2>
               <div className="h-px flex-1 bg-[#D8C1B8]" />
             </div>
 
-            <div className="space-y-7">
-              {milestones.map((item) => (
-                <div key={item.title} className="flex items-start gap-4">
-                  <div className="text-[#B98378] shrink-0 mt-0.5">
-                    <LaurelIcon className="w-11 h-11" />
-                  </div>
+            <div className="flex-1 flex flex-col">
+              {workExperience.map((exp) => (
+                <div
+                  key={exp.company}
+                  className="flex-1 border border-[#D8C1B8] bg-[#FBF7F4] p-6 md:p-7 flex flex-col justify-between"
+                >
                   <div>
-                    <h3 className="text-xs font-semibold tracking-[0.18em] uppercase text-[#2E1418]">
-                      {item.title}
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] tracking-[0.2em] uppercase text-[#6E352F] font-semibold">
+                      <span>Internship</span>
+                      <span>{exp.period}</span>
+                    </div>
+
+                    <h3 className="mt-3 font-editorial text-2xl font-bold text-[#140507]">
+                      {exp.role}
                     </h3>
-                    <p className="mt-1.5 text-sm text-[#6E4E52] leading-relaxed">
-                      {item.detail}
+                    <p className="mt-1 text-xs tracking-[0.16em] uppercase text-[#7A3E44] font-semibold">
+                      {exp.company}
                     </p>
+
+                    <ul className="mt-5 space-y-3.5 text-sm text-[#3D1D22] leading-relaxed">
+                      {exp.highlights.map((point) => (
+                        <li key={point} className="flex items-start gap-2.5">
+                          <SparkleIcon className="w-2.5 h-2.5 text-[#9A5E54] shrink-0 mt-1.5" />
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="mt-6 pt-4 border-t border-[#E5D3CC] flex flex-wrap gap-2">
+                    {exp.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="px-2.5 py-1 text-[10px] tracking-[0.14em] uppercase border border-[#D8C1B8] bg-[#EFE3DA] text-[#2E1418] font-medium"
+                      >
+                        {tag}
+                      </span>
+                    ))}
                   </div>
                 </div>
               ))}
@@ -1179,16 +1198,6 @@ function App() {
               </a>
 
               <a
-                href="tel:+919483956266"
-                className="flex items-center gap-3 hover:text-white transition-colors"
-              >
-                <span className="w-8 h-8 rounded-full border border-[#D6A99D]/50 flex items-center justify-center shrink-0">
-                  <FaPhone className="w-3.5 h-3.5 text-[#D6A99D]" />
-                </span>
-                <span>+91 9483956266</span>
-              </a>
-
-              <a
                 href={linkedinUrl}
                 target="_blank"
                 rel="noreferrer"
@@ -1218,16 +1227,19 @@ function App() {
                 </span>
                 <span>Bengaluru, Karnataka, India</span>
               </div>
+            </div>
 
+            <div className="mt-6 pt-5 border-t border-[#D6A99D]/25 flex flex-wrap items-center justify-between gap-4">
+              <p className="text-xs tracking-[0.14em] uppercase text-[#D6B4AC]">
+                Open to internships, full-time roles &amp; collaborations
+              </p>
               <a
                 href={resumeUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-3 hover:text-white transition-colors"
+                className="inline-flex items-center gap-2 px-5 py-2 rounded-full border border-[#D6A99D]/60 bg-[#EFE3DA]/10 text-[#F6EFEA] text-[11px] font-semibold tracking-[0.18em] uppercase hover:bg-[#EFE3DA] hover:text-[#2B1115] transition-colors"
               >
-                <span className="w-8 h-8 rounded-full border border-[#D6A99D]/50 flex items-center justify-center shrink-0">
-                  <FaFileLines className="w-3.5 h-3.5 text-[#D6A99D]" />
-                </span>
+                <FaFileLines className="w-3.5 h-3.5" />
                 <span>View Resume (PDF)</span>
               </a>
             </div>
