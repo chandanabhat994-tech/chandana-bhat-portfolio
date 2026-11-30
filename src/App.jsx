@@ -706,7 +706,7 @@ function App() {
 
           <h1 className="font-editorial text-[#2E1418] text-center md:text-left leading-[1.04]">
             <span className="block text-[clamp(1.5rem,3vw,2.25rem)] font-normal italic text-[#6E4E52] mb-1">
-              Hey I&apos;m
+              Hey, I&apos;m
             </span>
             <span className="block text-[clamp(2.75rem,6.5vw,5.25rem)] font-bold tracking-[0.015em] text-[#2E1418]">
               Chandana Bhat
@@ -724,7 +724,7 @@ function App() {
             className="md:col-span-6 relative z-10 pt-2 md:pt-4"
           >
             <p className="text-sm md:text-base tracking-[0.24em] uppercase text-[#140507] font-bold">
-              AI &amp; Full Stack Developer
+              AIML &amp; Full Stack Developer
             </p>
             <p className="mt-2 text-xs md:text-sm tracking-[0.22em] uppercase text-[#140507] font-semibold">
               Bengaluru, India
